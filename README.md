@@ -17,7 +17,7 @@
 
 ## 🕹️ Attract mode
 
-**Word Duel** is a retro arcade-style battle computer for the two-player, four-board, five-letter spelldown game. It tells you the best next guess, keeps score for both players, tracks whose turn it is, and learns the words that keep showing up.
+**Word Duel** is a retro arcade-style battle computer for two-player, multi-board spelldown games. Four boards by default, and you can set anywhere from 1 to 16. It tells you the best next guess, keeps score for both players, tracks whose turn it is, and learns the words that keep showing up.
 
 It looks like a glossy 1980s cabinet because spelling duels deserve a cabinet.
 
@@ -44,7 +44,7 @@ It looks like a glossy 1980s cabinet because spelling duels deserve a cabinet.
 2. **Type the word you played** (or want to play) into the guess box. Hit **Enter** or **Next guess**.
 3. **Paint the tiles** to match what the game showed you. Tap a tile once for yellow, twice for green, a third time to reset it to gray.
 4. **Log your opponent's moves.** Type their word and press **Opponent**, so every board stays accurate.
-5. **Follow the ★.** The star on boards 1 to 4 marks where the best move is right now.
+5. **Follow the ★.** The star on a board tab marks where the best move is right now.
 6. **Board cracked?** Type the answer and press **Solved**. It gets saved and the board clears.
 
 Tile colors work like the game:
@@ -63,12 +63,12 @@ Tile colors work like the game:
 | **Opponent** | Logs the word in the box as your opponent's guess |
 | **Solved** | Saves the answer to your word list and finishes the board |
 | **Undo** | Takes back the last move, including missed turns |
-| **New** | Starts a fresh match: clears all four boards, scores and turn |
+| **New** | Starts a fresh match: clears all boards, scores and turn |
 | **I missed turn** | You ran out of time, so it's the opponent's move |
 | **Opponent missed turn** | They let their clock run out, so it's your move again |
 | **−5 / +5** | Nudge either score if the real game and the cabinet drift apart |
 | **TURN › switch** | Flip whose turn it is |
-| **Settings** | Nouns and verbs preference, word length (4 to 8), opening word |
+| **Settings** | Nouns and verbs preference, word length (4 to 8), number of boards (1 to 16), opening word |
 | **Saved** | Your personal word list: add words, back up, restore, forget |
 | **How it works** | Sources and the thinking behind the suggestions |
 
@@ -99,6 +99,7 @@ A five-letter word is worth **95** points in total (5 × 15, plus 20 for the sol
 |---|---|
 | **Prefer nouns and verbs** | On by default: skips plurals, past tense and little words |
 | **Word length** | 4, 5, 6, 7 or 8 letters |
+| **Number of boards** | 1 to 16, with 4 as the default. Your choice is remembered, and changing it starts a new match (it asks you to tap twice if a match is in progress) |
 | **Opening word** (5 letters) | Auto, SALET, CRANE or SLATE |
 
 **Cheat code: back up your saved words.** Your list lives in your browser's local storage, so it stays on that device and browser. Open **Saved**, use the export box to copy your list, and paste it somewhere safe. To move to a new phone or laptop, paste it back in and restore.
@@ -126,6 +127,7 @@ A five-letter word is worth **95** points in total (5 × 15, plus 20 for the sol
 | **Memory** | Browser local storage, on your device only |
 | **Network** | Fonts only. No analytics, no accounts, no `fetch()` |
 | **Players** | 2 (you and the person you're about to beat) |
+| **Boards** | 1 to 16, 4 by default |
 | **Screens** | Phone and laptop |
 
 ## 🙏 Credits and fine print
